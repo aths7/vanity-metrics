@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Dopamine Meter",
+    "slug": "dopamine-meter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "dopamine-meter",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.atharvawankhede.dopaminemeter"
+    },
+    "android": {
+      "package": "com.atharvawankhede.dopaminemeter"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7d1fe71b-eab8-49fc-b2fa-8ee024c4cf34"
+      }
+    },
+    "owner": "aths7"
+  }
+}
